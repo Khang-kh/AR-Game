@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="demon" size="36.000000 20.250000" />
+    <ImageTarget name="wyvern" size="36.000000 20.250000" />
+    <ImageTarget name="dragon" size="36.000000 20.250000" />
+  </Tracking>
+</QCARConfig>

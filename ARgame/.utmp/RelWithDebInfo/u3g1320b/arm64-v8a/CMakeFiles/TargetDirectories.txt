@@ -1,0 +1,5 @@
+C:/Git_Repos/ARgame/.utmp/RelWithDebInfo/u3g1320b/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Git_Repos/ARgame/.utmp/RelWithDebInfo/u3g1320b/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Git_Repos/ARgame/.utmp/RelWithDebInfo/u3g1320b/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Git_Repos/ARgame/.utmp/RelWithDebInfo/u3g1320b/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Git_Repos/ARgame/.utmp/RelWithDebInfo/u3g1320b/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
